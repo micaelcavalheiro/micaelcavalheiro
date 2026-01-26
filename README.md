@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá 👋, eu sou Micael Cavalheiro
 
-<!--
-**micaelcavalheiro/micaelcavalheiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Front-end Developer em formação | HTML • CSS • JavaScript**  
+🇧🇷 Brasil
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Onde me encontrar
+
+<p align="left">
+  <a href="https://github.com/micaelcavalheiro">
+    <img src="https://img.shields.io/badge/GitHub-micaelcavalheiro-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://instagram.com/oreidosites">
+    <img src="https://img.shields.io/badge/Instagram-@micaelcavalheiro16-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🧠 O que eu faço
+
+- Crio interfaces web usando HTML, CSS e JavaScript
+- Desenvolvo layouts simples e responsivos
+- Aprendo na prática por meio de projetos pessoais
+- Evoluo minhas habilidades em front-end todos os dias
+
+---
+
+ ## 🛠️ Pilha de Tecnologias
+
+
+### Front-end
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+## 🚀 Objetivo
+
+> Busco minha primeira oportunidade na área de desenvolvimento front-end, com foco em aprendizado contínuo, prática constante e evolução profissional.
+
+⭐ Se gostou de algum projeto, fique à vontade para dar uma estrela  
+🤝 Aberto a colaborações e novos aprendizados
