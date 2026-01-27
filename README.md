@@ -11,8 +11,13 @@
   <a href="https://github.com/micaelcavalheiro">
     <img src="https://img.shields.io/badge/GitHub-micaelcavalheiro-181717?style=for-the-badge&logo=github" />
   </a>
+
   <a href="https://instagram.com/oreidosites">
     <img src="https://img.shields.io/badge/Instagram-@micaelcavalheiro16-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/micael-cavalheiro-734578308/">
+    <img src="https://img.shields.io/badge/LinkedIn-Micael%20Cavalheiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
