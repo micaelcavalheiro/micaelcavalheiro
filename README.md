@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/GitHub-micaelcavalheiro-181717?style=for-the-badge&logo=github" />
   </a>
 
-  <a href="https://instagram.com/oreidosites">
+  <a href="[https://instagram.com/oreidosites](https://www.instagram.com/micaelcavalheiro16/)">
     <img src="https://img.shields.io/badge/Instagram-@micaelcavalheiro16-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 
