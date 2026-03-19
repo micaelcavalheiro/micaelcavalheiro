@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Instagram-@micaelcavalheiro16-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 
-  <a href="https://www.linkedin.com/in/micael-cavalheiro-734578308/">
+  <a href="https://www.instagram.com/micaelcavalheiro16/">
     <img src="https://img.shields.io/badge/LinkedIn-Micael%20Cavalheiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
